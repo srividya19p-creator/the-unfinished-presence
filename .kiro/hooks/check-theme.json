@@ -1,0 +1,13 @@
+{
+  "name": "Verify Eerie Theme & Pacific Time",
+  "version": "1.0.0",
+  "description": "Reminds agent to keep dark palette and America/Los_Angeles timezone after saving index.html",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["index.html"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Verify that index.html uses a dark black/blue/brown palette, includes the exact ghost greeting, limits tarot history to 3 lines, and syncs the 24-hour clock strictly to America/Los_Angeles."
+  }
+}
